@@ -21,7 +21,7 @@
 ---
 
 ### MOST USED LANGUAGES
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=blamederek&layout=compact&theme=transparent&hide_border=true)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=blamederek&layout=compact&theme=tokyonight&hide_border=true&langs_count=3&hide=HTML,CSS,Shell,Swift,JavaScript,SQL,Haskell,C%23,Scala" />
 
 </div>
