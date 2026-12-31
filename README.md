@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="knight-ascii-60fps.webp" width="420" alt="ASCII art of a knight holding a white lily">
+  <img src="knight-ascii.gif" width="100%" alt="ASCII art of a knight holding a white lily beside the name blamederek">
 </p>
 
 ### LANGUAGES
